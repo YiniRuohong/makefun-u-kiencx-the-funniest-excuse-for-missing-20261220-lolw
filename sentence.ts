@@ -1,2 +1,2 @@
 export const SENTENCE =
-  "I'm sorry I missed the meeting; I saw the invite, nodded thoughtfully, and then forgot it existed.";
+  "I forgot the meeting, and I'd rather admit that than blame the wifi you can check.";
